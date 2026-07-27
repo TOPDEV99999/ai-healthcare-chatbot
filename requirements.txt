@@ -15,5 +15,5 @@ tqdm==4.67.1
 langdetect==1.0.9
 
 # --- Config / Types ---
-python-dotenv==1.1.1
+python-dotenv==1.2.2
 pydantic==2.11.7
